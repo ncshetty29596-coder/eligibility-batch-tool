@@ -1,0 +1,4 @@
+member_id,first_name,last_name,dob,service_date
+FAKE000001,Test,Alpha,1950-01-01,2026-12-01
+FAKE000002,Test,Bravo,1960-02-02,2026-12-01
+FAKE000003,Test,Charlie,1970-03-03,2026-12-01
